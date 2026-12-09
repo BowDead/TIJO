@@ -30,4 +30,16 @@ describe("detectCvKind", () => {
     expect(act).toThrow(InvalidInputError);
     expect(act).toThrow(expect.objectContaining({ code: "FILE_NOT_PDF" }));
   });
+
+  test("given a .txt file when detectCvKind then throws FILE_UNSUPPORTED", () => {
+    // given
+    const buffer = Buffer.from("x");
+
+    // when
+    const act = () => detectCvKind("cv.txt", buffer);
+
+    // then
+    expect(act).toThrow(UnsupportedFileTypeError);
+    expect(act).toThrow(expect.objectContaining({ code: "FILE_UNSUPPORTED" }));
+  });
 });
