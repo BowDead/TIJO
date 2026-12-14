@@ -23,4 +23,12 @@ Backend: http://localhost:3001
 
 ## Przypadki testowe dla testera manualnego
 
+| Pole                    | Wartość                                                                                                                                                                                                                                                                                                           |
+| :---------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **ID**                  | TC001                                                                                                                                                                                                                                                                                                             |
+| **Tytuł**               | Wgranie CV w formacie PDF przez "Wybierz plik"                                                                                                                                                                                                                                                                    |
+| **Warunki początkowe**  | Otwarta strona główna; brak wgranego CV                                                                                                                                                                                                                                                                           |
+| **Kroki testowe**       | 1. Kliknij "Wybierz plik".<br>2. Wybierz plik "cv-pelne.pdf" i zatwierdź.                                                                                                                                                                                                                                         |
+| **Oczekiwany rezultat** | Na chwile pojawia się: "Odczytywanie "cv-pelne.pdf"". Potem w panelu bocznym widać kartę z nazwą pliku i opisem "PDF · 1 str. · … słów" wraz z przyciskiem: "Zmień plik". W części głównej pojawia się panel: "Ocena ATS", "Podgląd CV" i "Tekst po anonimizacji". Przycisk "Oceń dopasowanie" staje się aktywny. |
+
 ## Technologie użyte w projekcie
