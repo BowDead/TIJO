@@ -39,4 +39,12 @@ Backend: http://localhost:3001
 | **Kroki testowe**       | 1. Kliknij "Wybierz plik".<br>2. Zmień filtr eksploratora na "wszystkie pliki"<br>3. Wybierz plik "notatka.txt"                                                                 |
 | **Oczekiwany rezultat** | Pod polem pojawia się komunikat o treści: "Nieobsługiwany format pliku. Wybierz PDF lub DOCX." . CV nie zostaje wczytane, nadal widać "Nie wgrano jeszcze CV" w panelu bocznym. |
 
+| Pole                    | Wartość                                                                                                                                            |
+| :---------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **ID**                  | TC003                                                                                                                                              |
+| **Tytuł**               | Ręczne ukrycie wybranego fragmentu                                                                                                                 |
+| **Warunki początkowe**  | Wgrane "cv-pelne.docx", Fokus na elemecie: "Tekst do anonimizacji"                                                                                 |
+| **Kroki testowe**       | 1. Zaznacz fragment: "Firma XYZ"<br>2. Kliknij przycisk: "Ukryj zaznaczenie".                                                                      |
+| **Oczekiwany rezultat** | Napis "Firma XYZ" zastaje zamieniona na tekst: [UKRYTE], na górze sekcji pojawia się znacznik: "ukryte ręcznie 1", zaznaczenie zostaje odznaczone. |
+
 ## Technologie użyte w projekcie
