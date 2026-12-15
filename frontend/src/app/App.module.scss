@@ -49,14 +49,3 @@
   display: block;
   font-size: 0.85rem;
 }
-
-.split {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: $space-lg;
-  align-items: start;
-
-  @media (max-width: 1200px) {
-    grid-template-columns: 1fr;
-  }
-}
