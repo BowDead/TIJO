@@ -47,9 +47,25 @@ Backend: http://localhost:3001
 | **Kroki testowe**       | 1. Zaznacz fragment: "Firma XYZ"<br>2. Kliknij przycisk: "Ukryj zaznaczenie".                                                                      |
 | **Oczekiwany rezultat** | Napis "Firma XYZ" zastaje zamieniona na tekst: [UKRYTE], na górze sekcji pojawia się znacznik: "ukryte ręcznie 1", zaznaczenie zostaje odznaczone. |
 
+| Pole                    | Wartość                                                                                                                                                                      |
+| :---------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **ID**                  | TC004                                                                                                                                                                        |
+| **Tytuł**               | Ręczne ukrycie wszystkich wystąpień zaznaczonej frazy.                                                                                                                       |
+| **Warunki początkowe**  | Wgrane "cv-pelne.docx", Fokus na elemecie: "Tekst do anonimizacji"                                                                                                           |
+| **Kroki testowe**       | 1. Zaznacz fragment: "Firma" w linii "Frontend Developer, Firma XYZ...".<br>2. Kliknij przycisk: "Ukryj wszędzie".                                                           |
+| **Oczekiwany rezultat** | Wszystkie wystąpienia słowa: "Firma" (2) zastają zamienione przez tekst: [UKRYTE], na górze sekcji pojawia się znacznik: "ukryte ręcznie 2", zaznaczenie zostaje odznaczone. |
+
 | Pole                    | Wartość                                                                                                                                                                                                   |
 | :---------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **ID**                  | TC004                                                                                                                                                                                                     |
+| **ID**                  | TC005                                                                                                                                                                                                     |
+| **Tytuł**               | Pobranie zanonimizowanego CV jako plik .md                                                                                                                                                                |
+| **Warunki początkowe**  | Wgrane "cv-pelne.docx", Fokus na elemecie: "Tekst do anonimizacji"                                                                                                                                        |
+| **Kroki testowe**       | 1. W panelu: "Tekst do anonimizacji" kliknij przycisk: "Pobierz .md". <br>2. Otwórz pobrany plik.                                                                                                         |
+| **Oczekiwany rezultat** | Plik markdown zostaje pobrany, a po otwarciu w środku pliku znajduje się ta sama treść ktora była widoczna w panelu: "Tekst do anonimizacji" włącznie z odpowiednimi etykietami zamiast danych osobowych. |
+
+| Pole                    | Wartość                                                                                                                                                                                                   |
+| :---------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **ID**                  | TC005                                                                                                                                                                                                     |
 | **Tytuł**               | Pobranie zanonimizowanego CV jako plik .md                                                                                                                                                                |
 | **Warunki początkowe**  | Wgrane "cv-pelne.docx", Fokus na elemecie: "Tekst do anonimizacji"                                                                                                                                        |
 | **Kroki testowe**       | 1. W panelu: "Tekst do anonimizacji" kliknij przycisk: "Pobierz .md". <br>2. Otwórz pobrany plik.                                                                                                         |
