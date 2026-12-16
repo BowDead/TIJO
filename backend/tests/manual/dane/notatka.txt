@@ -1,0 +1,24 @@
+Jan Kowalski
+jan.kowalski@example.com | +48 600 700 800 | github.com/jankowalski | linkedin.com/in/jankowalski
+ul. Długa 5/3, 00-950 Warszawa
+
+PODSUMOWANIE
+Programista JavaScript z trzyletnim doświadczeniem w tworzeniu aplikacji webowych.
+
+DOŚWIADCZENIE
+Frontend Developer, Firma XYZ, 03.2021 – obecnie
+- Wdrożyłem nowy panel klienta w React, skracając czas obsługi o 30%
+- Zoptymalizowałem zapytania SQL, zmniejszając czas ładowania o 40%
+- Prowadziłem code review w zespole 5 osób
+Junior Developer, Firma ABC, 06.2019 – 02.2021
+- Stworzyłem REST API w Node.js i Express
+- Zautomatyzowałem testy z użyciem Jest
+
+WYKSZTAŁCENIE
+Informatyka, Politechnika Krakowska, 2015 – 2019
+
+UMIEJĘTNOŚCI
+JavaScript, TypeScript, React, Node.js, Express, PostgreSQL, Docker, Git
+
+JĘZYKI
+Angielski – B2
