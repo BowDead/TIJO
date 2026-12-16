@@ -19,6 +19,66 @@ Backend: http://localhost:3001
 
 ## Testy
 
+### Testy jednostkowe (Unit Tests)
+
+1. [Zamiana numeru PESEL na etykietę `[PESEL]`](backend/tests/unit/anonymizer.test.js#L8-L20)
+
+2. [Zamiana numeru telefonu z prefiksem `+48` na etykietę `[TELEFON]`](backend/tests/unit/anonymizer.test.js#L22-L34)
+
+3. [Rozróżnianie i anonimizacja linków GitHub oraz LinkedIn](backend/tests/unit/anonymizer.test.js#L36-L57)
+
+4. [Ocena długości CV przy zbyt małej liczbie słów (3 pkt)](backend/tests/unit/ats-criteria.test.js#L12-L21)
+
+5. [Ocena długości CV w idealnym zakresie liczby słów (10 pkt)](backend/tests/unit/ats-criteria.test.js#L22-L31)
+
+6. [Ocena długości CV przy zbyt dużej liczbie słów (3 pkt)](backend/tests/unit/ats-criteria.test.js#L32-L41)
+
+7. [Zwrócenie wyniku ogólnego przy braku oceny dopasowania słów kluczowych](backend/tests/unit/ats-score.test.js#L13-L22)
+
+8. [Błąd `INVALID_INPUT`, gdy opis ogłoszenia jest liczbą](backend/tests/unit/ats-score.test.js#L26-L36)
+
+9. [Błąd `JOB_DESCRIPTION_TOO_LONG` dla ogłoszenia dłuższego niż 20 000 znaków](backend/tests/unit/ats-score.test.js#L38-L53)
+
+10. [Rozpoznanie pliku `.PDF` z poprawną sygnaturą PDF](backend/tests/unit/file-type.test.js#L11-L20)
+
+11. [Błąd `FILE_NOT_PDF` dla pliku `.pdf` bez sygnatury PDF](backend/tests/unit/file-type.test.js#L22-L32)
+
+12. [Błąd `FILE_UNSUPPORTED` dla pliku `.txt`](backend/tests/unit/file-type.test.js#L34-L44)
+
+13. [Wykrycie `JavaScript` bez osobnego wykrywania `Java`](backend/tests/unit/skills.test.js#L10-L19)
+
+14. [Wykrycie umiejętności `TypeScript` z poprawną wielkością liter](backend/tests/unit/skills.test.js#L21-L30)
+
+15. [Wykrywanie sekcji CV wyłącznie na podstawie nagłówków](backend/tests/unit/skills.test.js#L33-L48)
+
+### Testy integracyjne
+
+1. [`POST /api/cv/anonymize` – anonimizacja imienia, nazwiska i adresu e-mail (200)](backend/tests/integration/anonymize.test.js#L9-L23)
+
+2. [`POST /api/cv/anonymize` – błąd 400 `CV_TEXT_MISSING` przy braku pola `text`](backend/tests/integration/anonymize.test.js#L25-L35)
+
+3. [`POST /api/cv/anonymize` – błąd 413 `CV_TEXT_TOO_LONG` dla tekstu powyżej 50 000 znaków](backend/tests/integration/anonymize.test.js#L37-L47)
+
+4. [`POST /api/cv/anonymize` – błąd 400 `INVALID_INPUT` dla niepoprawnego JSON](backend/tests/integration/anonymize.test.js#L49-L62)
+
+5. [`POST /api/cv/anonymize` – błąd 413 `PAYLOAD_TOO_LARGE` dla żądania powyżej 1 MB](backend/tests/integration/anonymize.test.js#L64-L74)
+
+6. [`POST /api/cv/ats-score` – obliczenie oceny ogólnej ATS dla 7 kryteriów bez ogłoszenia (200)](backend/tests/integration/ats-score.test.js#L9-L35)
+
+7. [`POST /api/cv/ats-score` – połączenie oceny ogólnej i dopasowania słów kluczowych 70/30 (200)](backend/tests/integration/ats-score.test.js#L37-L56)
+
+8. [`POST /api/cv/ats-score` – błąd 413 `JOB_DESCRIPTION_TOO_LONG` dla ogłoszenia powyżej 20 000 znaków](backend/tests/integration/ats-score.test.js#L58-L71)
+
+9. [`POST /api/cv/ats-score` – pominięcie dopasowania słów kluczowych dla ogłoszenia z samymi spacjami (200)](backend/tests/integration/ats-score.test.js#L73-L84)
+
+10. [`POST /api/cv/parse` – błąd 415 `FILE_UNSUPPORTED` dla pliku `.txt`](backend/tests/integration/parse.test.js#L22-L32)
+
+11. [`POST /api/cv/parse` – błąd 400 `FILE_EMPTY` dla pustego pliku `.pdf`](backend/tests/integration/parse.test.js#L34-L44)
+
+12. [`POST /api/cv/parse` – błąd 413 `FILE_TOO_LARGE` dla pliku większego niż 10 MB](backend/tests/integration/parse.test.js#L46-L59)
+
+13. [`POST /api/cv/parse` – parsowanie poprawnego pliku PDF ze zwrotem tekstu i statystyk (200)](backend/tests/integration/parse.test.js#L61-L76)
+
 ## Dokumentacja API
 
 ## Przypadki testowe dla testera manualnego
