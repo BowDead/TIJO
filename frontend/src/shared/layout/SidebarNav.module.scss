@@ -1,0 +1,56 @@
+@use "@/shared/styles/variables" as *;
+
+.nav {
+  display: block;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+
+  @media (max-width: $breakpoint-sidebar) {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: $radius;
+  background: transparent;
+  color: $color-muted-text;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color 0.15s,
+    color 0.15s,
+    border-color 0.15s;
+
+  @media (max-width: $breakpoint-sidebar) {
+    width: auto;
+  }
+
+  &:hover:not(:disabled) {
+    background: $color-muted-bg;
+    color: $color-text;
+  }
+
+  &[aria-selected="true"]:not(:disabled) {
+    border-color: rgba($color-primary, 0.28);
+    background: $color-primary-bg;
+    color: $color-primary-text;
+    font-weight: 600;
+  }
+
+  &:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+}

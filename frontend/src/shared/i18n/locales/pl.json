@@ -6,6 +6,12 @@
     "readingTitle": "Odczytywanie pliku…",
     "emptyTitle": "Nie wgrano jeszcze CV",
     "emptyText": "Wgraj plik PDF lub DOCX w panelu po lewej. Tekst CV zamienimy na Markdown, ukryjemy dane osobowe i ocenimy zgodność z ATS.",
+    "nav": {
+      "label": "Widoki analizy",
+      "ats": "Ocena ATS",
+      "anonymize": "Anonimizacja",
+      "preview": "Podgląd CV"
+    },
     "steps": {
       "upload": {
         "title": "Wgraj CV",
